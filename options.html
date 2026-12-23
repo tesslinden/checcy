@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <title>checcy: devboxes</title>
+        <style>
+            body {
+                font: 14px/1.5 system-ui, sans-serif;
+                max-width: 560px;
+                margin: 32px auto;
+                padding: 0 16px;
+                color: #1f2937;
+            }
+            h1 {
+                font-size: 20px;
+                margin-bottom: 4px;
+            }
+            h2 {
+                font-size: 15px;
+                margin-top: 28px;
+            }
+            .hint {
+                color: #6b7280;
+                margin-top: 0;
+            }
+            form {
+                display: flex;
+                gap: 8px;
+            }
+            input {
+                flex: 1;
+                padding: 6px 8px;
+                font: inherit;
+            }
+            button {
+                font: inherit;
+                padding: 4px 10px;
+                cursor: pointer;
+            }
+            #form-message {
+                min-height: 1.5em;
+                color: #b91c1c;
+            }
+            ul {
+                list-style: none;
+                padding: 0;
+            }
+            li {
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                padding: 6px 0;
+                border-bottom: 1px solid #e5e7eb;
+            }
+            li .label {
+                flex: 1;
+                font-family: ui-monospace, monospace;
+            }
+            li.active .label {
+                font-weight: 600;
+            }
+            li.active .label::after {
+                content: "  ← target";
+                font-family: system-ui, sans-serif;
+                font-weight: 400;
+                color: #6b7280;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>checcy</h1>
+        <p class="hint">
+            Clicking checcy on a prod Reccy page opens the same page on the target below. Clicking it on a devbox
+            makes that devbox the target.
+        </p>
+
+        <h2>Choose a devbox</h2>
+        <form id="devbox-form">
+            <input id="devbox-input" placeholder="Devbox URL or branch name" autocomplete="off" autofocus />
+            <button type="submit">Make target</button>
+        </form>
+        <p id="form-message"></p>
+
+        <h2>Targets</h2>
+        <ul id="target-list"></ul>
+
+        <script type="module" src="options.js"></script>
+    </body>
+</html>
