@@ -107,19 +107,16 @@ async function drawMenu({ target, devboxes }) {
     }
 }
 
+// The target shows in the button's tooltip.
 async function drawButton({ target, devboxes }) {
-    await chrome.action.setBadgeBackgroundColor({ color: "#4b5563" });
-    if (!target) {
-        await chrome.action.setBadgeText({ text: "" });
-        await chrome.action.setTitle({ title: "checcy: no devbox chosen yet" });
-        return;
-    }
+    const title = target ? `checcy: prod ⇄ ${targetLabel(target, devboxes)}` : "checcy: no devbox chosen yet";
+    await chrome.action.setTitle({ title });
+}
+
+function targetLabel(target, devboxes) {
     if (target.kind === TargetKind.Local) {
-        await chrome.action.setBadgeText({ text: "loc" });
-        await chrome.action.setTitle({ title: `checcy: prod ⇄ ${LOCAL_ORIGIN}` });
-        return;
+        return `local Reccy (${LOCAL_ORIGIN})`;
     }
     const devbox = devboxes.find((remembered) => remembered.hash === target.hash) ?? { hash: target.hash, branch: null };
-    await chrome.action.setBadgeText({ text: target.hash.slice(0, 4) });
-    await chrome.action.setTitle({ title: `checcy: prod ⇄ ${devboxLabel(devbox)}` });
+    return devboxLabel(devbox);
 }

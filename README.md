@@ -6,7 +6,7 @@ Chrome extension to flip between prod Reccy and a devbox (or local) version of t
   (`https://reccy.bighatbio.me/...`) in a new tab. That devbox becomes checcy's target.
 - **On a prod page:** click checcy to open the same page on the target. With no target yet, checcy opens its devbox
   picker.
-- **The badge** shows the first 4 characters of the target devbox's hash (`loc` for local Reccy).
+- **Hover over the icon** to see the target.
 - **Right-click the icon** to switch target among the last 4 devboxes or local Reccy
   (`http://local.bighatbio.me:3000`), or to open the picker.
 - **The picker** takes a devbox URL or a branch name. A devbox's hash is the first 8 hex characters of the SHA-256 of
