@@ -1,0 +1,32 @@
+options.js
+  s_d4d39889df8148::t_83261b7df6774a 1-77
+README.md
+  s_d4d39889df8148::t_9df62eb54691ca 2-17
+manifest.json
+  s_d4d39889df8148::t_5f18e404c83b24 3-4,7-9,12-17
+state.js
+  s_d4d39889df8148::t_98c135c1d4e1b7 1-59
+background.js
+  s_d4d39889df8148::t_518074d70bca61 111
+  s_d4d39889df8148::t_2219a0976af3bc 1-11,13-15,17-110,112-125
+urls.js
+  s_d4d39889df8148::t_e7e272399028af 1-90
+options.html
+  s_d4d39889df8148::t_236afa6d7b68e0 1-89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5b8147794a68f133d9f5065ec1fa0f0a154b34a7",
+  "prompts": {},
+  "sessions": {
+    "s_d4d39889df8148": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7b392e9d-db63-4d92-8fba-80e9c341b916",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Tess Linden <tlinden@bighatbio.com>"
+    }
+  }
+}
